@@ -34,7 +34,6 @@ Here is the full html markup
             `<div class="mix category-1" data-my-order="4"> Item Four </div>`
           `</div>`
         `</div>`
-
      `<script src="js/jquery.min.js"></script>`
      `<script src="js/mixitup.min.js"></script>`
      `<script src="js/script.js"></script>`
@@ -44,12 +43,12 @@ Here is the full html markup
 
 Instantiate MixitUp in you script file 
 
-(function(){
-     "use strict";
-     $(document).ready(function(){
-        $('.portfolio-items').mixItUp();
-     });
+`(function(){`
+     `"use strict";`
+     `$(document).ready(function(){`
+        `$('.portfolio-items').mixItUp();`
+     `});`
      
-})();
+`})();`
 
 That's it :) 
