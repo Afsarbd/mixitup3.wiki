@@ -7,7 +7,7 @@ Download Mixitup from [here](https://github.com/patrickkunka/mixitup)
 
 #Step 2: 
 
-Add mixitup.min.js file in html body like <script src="mixitup.min.js"></script>
+Add mixitup.min.js file in html body like `<script src="mixitup.min.js"></script>`
 
 Here is the full html markup 
 
